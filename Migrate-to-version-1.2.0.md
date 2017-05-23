@@ -8,9 +8,9 @@ The following table displays the old options and their default values to the lef
 'comments-page.title'    => 'Comments',                          | D | --> pages.comments.title
                                                                  | A | 'pages.comments.title'      => function ($page) { return 'Comments for “' . $page->title() . '”'; },
 'comments-page.dirname'  => 'comments',                          | R | 'pages.comments.dirname'    => 'comments',
-'comments-page.template' => 'comments',                          | R | 'pages.comments.template'
+'comments-page.template' => 'comments',                          | R | 'pages.comments.template'   => 'comments',
 'comment-page.dirname'   => 'comment',                           | R | 'pages.comment.dirname'     => 'comment',
-'comment-page.template'  => 'comment',                           | R | 'pages.comment.template'
+'comment-page.template'  => 'comment',                           | R | 'pages.comment.template'    => 'comment',
 'comments-snippet'       => 'comments',                          | D |
 'form.submit'            => 'submit',                            |   | 'form.submit'               => 'submit',
 'form.preview'           => 'preview',                           |   | 'form.preview'              => 'preview',
